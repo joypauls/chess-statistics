@@ -1,0 +1,117 @@
+{
+  "metadata": {
+    "generatedAt": "dev",
+    "sourceFiles": ["fake"],
+    "maxGames": 0,
+    "maxPlies": 8,
+    "processedGames": 0,
+    "includedGames": 0,
+    "skippedGames": 0
+  },
+  "records": [
+    { "timeClass": "rapid", "ply": 1, "color": "white", "piece": "P", "from": "e2", "to": "e4", "count": 42000 },
+    { "timeClass": "rapid", "ply": 1, "color": "white", "piece": "P", "from": "d2", "to": "d4", "count": 31000 },
+    { "timeClass": "rapid", "ply": 1, "color": "white", "piece": "P", "from": "c2", "to": "c4", "count": 8000 },
+    { "timeClass": "rapid", "ply": 1, "color": "white", "piece": "P", "from": "f2", "to": "f4", "count": 2500 },
+    { "timeClass": "rapid", "ply": 1, "color": "white", "piece": "N", "from": "g1", "to": "f3", "count": 6000 },
+
+    { "timeClass": "rapid", "ply": 2, "color": "black", "piece": "P", "from": "e7", "to": "e5", "count": 39000 },
+    { "timeClass": "rapid", "ply": 2, "color": "black", "piece": "P", "from": "c7", "to": "c5", "count": 21000 },
+    { "timeClass": "rapid", "ply": 2, "color": "black", "piece": "P", "from": "d7", "to": "d5", "count": 15000 },
+    { "timeClass": "rapid", "ply": 2, "color": "black", "piece": "P", "from": "e7", "to": "e6", "count": 12000 },
+    { "timeClass": "rapid", "ply": 2, "color": "black", "piece": "P", "from": "c7", "to": "c6", "count": 8000 },
+    { "timeClass": "rapid", "ply": 2, "color": "black", "piece": "N", "from": "g8", "to": "f6", "count": 11000 },
+    { "timeClass": "rapid", "ply": 2, "color": "black", "piece": "P", "from": "g7", "to": "g6", "count": 4000 },
+
+    { "timeClass": "rapid", "ply": 3, "color": "white", "piece": "N", "from": "g1", "to": "f3", "count": 28000 },
+    { "timeClass": "rapid", "ply": 3, "color": "white", "piece": "N", "from": "b1", "to": "c3", "count": 17000 },
+    { "timeClass": "rapid", "ply": 3, "color": "white", "piece": "B", "from": "f1", "to": "c4", "count": 14000 },
+    { "timeClass": "rapid", "ply": 3, "color": "white", "piece": "P", "from": "d2", "to": "d4", "count": 16000 },
+    { "timeClass": "rapid", "ply": 3, "color": "white", "piece": "B", "from": "f1", "to": "b5", "count": 8000 },
+    { "timeClass": "rapid", "ply": 3, "color": "white", "piece": "P", "from": "c2", "to": "c3", "count": 5000 },
+
+    { "timeClass": "rapid", "ply": 4, "color": "black", "piece": "N", "from": "g8", "to": "f6", "count": 24000 },
+    { "timeClass": "rapid", "ply": 4, "color": "black", "piece": "N", "from": "b8", "to": "c6", "count": 16000 },
+    { "timeClass": "rapid", "ply": 4, "color": "black", "piece": "B", "from": "f8", "to": "e7", "count": 9000 },
+    { "timeClass": "rapid", "ply": 4, "color": "black", "piece": "B", "from": "f8", "to": "c5", "count": 8000 },
+    { "timeClass": "rapid", "ply": 4, "color": "black", "piece": "P", "from": "a7", "to": "a6", "count": 7000 },
+    { "timeClass": "rapid", "ply": 4, "color": "black", "piece": "P", "from": "d7", "to": "d6", "count": 6000 },
+    { "timeClass": "rapid", "ply": 4, "color": "black", "piece": "B", "from": "f8", "to": "b4", "count": 5000 },
+    { "timeClass": "rapid", "ply": 4, "color": "black", "piece": "P", "from": "d7", "to": "d5", "count": 5000 },
+
+    { "timeClass": "rapid", "ply": 5, "color": "white", "piece": "P", "from": "d2", "to": "d4", "count": 18000 },
+    { "timeClass": "rapid", "ply": 5, "color": "white", "piece": "P", "from": "c2", "to": "c3", "count": 9000 },
+    { "timeClass": "rapid", "ply": 5, "color": "white", "piece": "K", "from": "e1", "to": "g1", "count": 6000 },
+    { "timeClass": "rapid", "ply": 5, "color": "white", "piece": "B", "from": "c1", "to": "g5", "count": 4000 },
+    { "timeClass": "rapid", "ply": 5, "color": "white", "piece": "P", "from": "h2", "to": "h3", "count": 4000 },
+    { "timeClass": "rapid", "ply": 5, "color": "white", "piece": "B", "from": "c1", "to": "e3", "count": 3000 },
+
+    { "timeClass": "rapid", "ply": 6, "color": "black", "piece": "P", "from": "a7", "to": "a6", "count": 9000 },
+    { "timeClass": "rapid", "ply": 6, "color": "black", "piece": "P", "from": "d7", "to": "d6", "count": 8000 },
+    { "timeClass": "rapid", "ply": 6, "color": "black", "piece": "B", "from": "f8", "to": "e7", "count": 7000 },
+    { "timeClass": "rapid", "ply": 6, "color": "black", "piece": "N", "from": "b8", "to": "d7", "count": 4000 },
+    { "timeClass": "rapid", "ply": 6, "color": "black", "piece": "K", "from": "e8", "to": "g8", "count": 4000 },
+    { "timeClass": "rapid", "ply": 6, "color": "black", "piece": "P", "from": "b7", "to": "b5", "count": 4000 },
+    { "timeClass": "rapid", "ply": 6, "color": "black", "piece": "B", "from": "c8", "to": "g4", "count": 3000 },
+
+    { "timeClass": "rapid", "ply": 7, "color": "white", "piece": "P", "from": "h2", "to": "h3", "count": 4000 },
+    { "timeClass": "rapid", "ply": 7, "color": "white", "piece": "P", "from": "a2", "to": "a4", "count": 4000 },
+    { "timeClass": "rapid", "ply": 7, "color": "white", "piece": "K", "from": "e1", "to": "g1", "count": 4000 },
+    { "timeClass": "rapid", "ply": 7, "color": "white", "piece": "Q", "from": "d1", "to": "d3", "count": 3000 },
+    { "timeClass": "rapid", "ply": 7, "color": "white", "piece": "R", "from": "a1", "to": "d1", "count": 2000 },
+    { "timeClass": "rapid", "ply": 7, "color": "white", "piece": "B", "from": "c1", "to": "b2", "count": 3000 },
+    { "timeClass": "rapid", "ply": 7, "color": "white", "piece": "R", "from": "h1", "to": "e1", "count": 3000 },
+
+    { "timeClass": "rapid", "ply": 8, "color": "black", "piece": "P", "from": "h7", "to": "h6", "count": 5000 },
+    { "timeClass": "rapid", "ply": 8, "color": "black", "piece": "N", "from": "b8", "to": "d7", "count": 4000 },
+    { "timeClass": "rapid", "ply": 8, "color": "black", "piece": "K", "from": "e8", "to": "g8", "count": 4000 },
+    { "timeClass": "rapid", "ply": 8, "color": "black", "piece": "Q", "from": "d8", "to": "c7", "count": 3000 },
+    { "timeClass": "rapid", "ply": 8, "color": "black", "piece": "B", "from": "c8", "to": "d7", "count": 3000 },
+    { "timeClass": "rapid", "ply": 8, "color": "black", "piece": "P", "from": "b7", "to": "b5", "count": 4000 },
+    { "timeClass": "rapid", "ply": 8, "color": "black", "piece": "R", "from": "a8", "to": "d8", "count": 2000 },
+    { "timeClass": "rapid", "ply": 8, "color": "black", "piece": "Q", "from": "d8", "to": "e7", "count": 2000 },
+
+    { "timeClass": "blitz", "ply": 1, "color": "white", "piece": "P", "from": "e2", "to": "e4", "count": 55000 },
+    { "timeClass": "blitz", "ply": 1, "color": "white", "piece": "P", "from": "d2", "to": "d4", "count": 25000 },
+    { "timeClass": "blitz", "ply": 1, "color": "white", "piece": "P", "from": "c2", "to": "c4", "count": 5000 },
+    { "timeClass": "blitz", "ply": 1, "color": "white", "piece": "N", "from": "g1", "to": "f3", "count": 4000 },
+
+    { "timeClass": "blitz", "ply": 2, "color": "black", "piece": "P", "from": "e7", "to": "e5", "count": 45000 },
+    { "timeClass": "blitz", "ply": 2, "color": "black", "piece": "P", "from": "c7", "to": "c5", "count": 28000 },
+    { "timeClass": "blitz", "ply": 2, "color": "black", "piece": "P", "from": "d7", "to": "d5", "count": 10000 },
+    { "timeClass": "blitz", "ply": 2, "color": "black", "piece": "P", "from": "e7", "to": "e6", "count": 8000 },
+    { "timeClass": "blitz", "ply": 2, "color": "black", "piece": "N", "from": "g8", "to": "f6", "count": 8000 },
+
+    { "timeClass": "blitz", "ply": 3, "color": "white", "piece": "N", "from": "g1", "to": "f3", "count": 32000 },
+    { "timeClass": "blitz", "ply": 3, "color": "white", "piece": "N", "from": "b1", "to": "c3", "count": 22000 },
+    { "timeClass": "blitz", "ply": 3, "color": "white", "piece": "B", "from": "f1", "to": "c4", "count": 18000 },
+    { "timeClass": "blitz", "ply": 3, "color": "white", "piece": "B", "from": "f1", "to": "b5", "count": 10000 },
+    { "timeClass": "blitz", "ply": 3, "color": "white", "piece": "P", "from": "d2", "to": "d4", "count": 14000 },
+
+    { "timeClass": "blitz", "ply": 4, "color": "black", "piece": "N", "from": "g8", "to": "f6", "count": 28000 },
+    { "timeClass": "blitz", "ply": 4, "color": "black", "piece": "N", "from": "b8", "to": "c6", "count": 20000 },
+    { "timeClass": "blitz", "ply": 4, "color": "black", "piece": "B", "from": "f8", "to": "c5", "count": 12000 },
+    { "timeClass": "blitz", "ply": 4, "color": "black", "piece": "B", "from": "f8", "to": "b4", "count": 7000 },
+    { "timeClass": "blitz", "ply": 4, "color": "black", "piece": "P", "from": "a7", "to": "a6", "count": 9000 },
+
+    { "timeClass": "blitz", "ply": 5, "color": "white", "piece": "P", "from": "d2", "to": "d4", "count": 22000 },
+    { "timeClass": "blitz", "ply": 5, "color": "white", "piece": "P", "from": "c2", "to": "c3", "count": 11000 },
+    { "timeClass": "blitz", "ply": 5, "color": "white", "piece": "K", "from": "e1", "to": "g1", "count": 8000 },
+    { "timeClass": "blitz", "ply": 5, "color": "white", "piece": "B", "from": "c1", "to": "g5", "count": 6000 },
+
+    { "timeClass": "blitz", "ply": 6, "color": "black", "piece": "P", "from": "a7", "to": "a6", "count": 11000 },
+    { "timeClass": "blitz", "ply": 6, "color": "black", "piece": "P", "from": "d7", "to": "d6", "count": 10000 },
+    { "timeClass": "blitz", "ply": 6, "color": "black", "piece": "B", "from": "f8", "to": "e7", "count": 8000 },
+    { "timeClass": "blitz", "ply": 6, "color": "black", "piece": "K", "from": "e8", "to": "g8", "count": 6000 },
+
+    { "timeClass": "blitz", "ply": 7, "color": "white", "piece": "R", "from": "h1", "to": "e1", "count": 5000 },
+    { "timeClass": "blitz", "ply": 7, "color": "white", "piece": "Q", "from": "d1", "to": "d3", "count": 4000 },
+    { "timeClass": "blitz", "ply": 7, "color": "white", "piece": "P", "from": "a2", "to": "a4", "count": 5000 },
+    { "timeClass": "blitz", "ply": 7, "color": "white", "piece": "B", "from": "c1", "to": "e3", "count": 4000 },
+
+    { "timeClass": "blitz", "ply": 8, "color": "black", "piece": "N", "from": "b8", "to": "d7", "count": 5000 },
+    { "timeClass": "blitz", "ply": 8, "color": "black", "piece": "Q", "from": "d8", "to": "c7", "count": 4000 },
+    { "timeClass": "blitz", "ply": 8, "color": "black", "piece": "P", "from": "h7", "to": "h6", "count": 6000 },
+    { "timeClass": "blitz", "ply": 8, "color": "black", "piece": "K", "from": "e8", "to": "c8", "count": 1500 }
+  ]
+}
