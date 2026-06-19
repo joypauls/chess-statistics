@@ -85,13 +85,13 @@ export function OpeningHeatmapBoard() {
     <section className="mx-auto flex w-full max-w-5xl flex-col gap-8">
       <div>
         <p className="text-xs font-semibold uppercase tracking-[0.35em] text-stone-400">
-          Opening Ghosts
+          Openings Heatmap
         </p>
-        <h1 className="mt-3 text-4xl font-bold tracking-tight text-stone-900 md:text-6xl">
-          Human openings,
+        {/* <h2 className="mt-3 text-4xl font-bold tracking-tight text-stone-900 md:text-6xl">
+          Human opening,
           <br className="hidden sm:block" />
           {" "}rendered as heat.
-        </h1>
+        </h2> */}
         <p className="mt-4 max-w-xl text-base text-stone-500">
           Common early moves shown as crimson heat and flow arrows.
           Filter by time control, depth, side, and piece type.

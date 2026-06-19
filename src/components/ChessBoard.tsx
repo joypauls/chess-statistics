@@ -6,13 +6,12 @@ import type { ReactNode } from "react";
 const files = ["a", "b", "c", "d", "e", "f", "g", "h"];
 const ranks = ["8", "7", "6", "5", "4", "3", "2", "1"];
 
-const LIGHT_SQ = "#f0d9b5";
-const DARK_SQ = "#4a3a2a";
+const SQ_COLOR = "#f0d9b5";
 const HEAT_COLOR = "#b91c1c";
 
 const startingPieces: Record<string, string> = {
-  a1: "♖", b1: "♘", c1: "♗", d1: "♕", e1: "♔", f1: "♗", g1: "♘", h1: "♖",
-  a2: "♙", b2: "♙", c2: "♙", d2: "♙", e2: "♙", f2: "♙", g2: "♙", h2: "♙",
+  a1: "♜", b1: "♞", c1: "♝", d1: "♛", e1: "♚", f1: "♝", g1: "♞", h1: "♜",
+  a2: "♟", b2: "♟", c2: "♟", d2: "♟", e2: "♟", f2: "♟", g2: "♟", h2: "♟",
   a8: "♜", b8: "♞", c8: "♝", d8: "♛", e8: "♚", f8: "♝", g8: "♞", h8: "♜",
   a7: "♟", b7: "♟", c7: "♟", d7: "♟", e7: "♟", f7: "♟", g7: "♟", h7: "♟",
 };
@@ -51,10 +50,11 @@ export function ChessBoard({ heatBySquare, children }: Props) {
           }}
         >
           <div className="absolute inset-0 grid grid-cols-8 grid-rows-8">
-            {ranks.flatMap((rank, rankIndex) =>
-              files.map((file, fileIndex) => {
+            {ranks.flatMap((rank) =>
+              files.map((file) => {
                 const square = `${file}${rank}`;
-                const isLight = (rankIndex + fileIndex) % 2 === 0;
+                const rankNum = parseInt(rank);
+                const isWhitePiece = rankNum <= 2;
                 const heatIntensity = heatBySquare.get(square) ?? 0;
                 const pieceSymbol = startingPieces[square];
 
@@ -62,7 +62,7 @@ export function ChessBoard({ heatBySquare, children }: Props) {
                   <div
                     key={square}
                     className="relative flex items-center justify-center"
-                    style={{ backgroundColor: isLight ? LIGHT_SQ : DARK_SQ }}
+                    style={{ backgroundColor: SQ_COLOR, boxShadow: "inset 0 0 0 0.5px rgba(0,0,0,0.15)" }}
                   >
                     <motion.div
                       className="absolute inset-0"
@@ -77,8 +77,11 @@ export function ChessBoard({ heatBySquare, children }: Props) {
                     />
                     {pieceSymbol && (
                       <span
-                        className="relative z-10 select-none text-2xl leading-none drop-shadow md:text-4xl"
-                        style={{ color: isLight ? "#292524" : "#f0d9b5" }}
+                        className="relative z-10 select-none text-2xl leading-none md:text-4xl"
+                        style={{
+                          color: isWhitePiece ? "#ffffff" : "#1c1917",
+                          filter: "drop-shadow(0 1px 2px rgba(100,100,100,0.5))",
+                        }}
                       >
                         {pieceSymbol}
                       </span>
